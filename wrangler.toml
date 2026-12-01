@@ -3,7 +3,7 @@ main = "cloudflare/worker.js"
 compatibility_date = "2026-07-24"
 
 [vars]
-RELAY_PUBLIC = "1"
+RELAY_PUBLIC = "0"
 RELAY_ALLOWED_ORIGINS = ""
 RELAY_MAX_BYTES_PER_MINUTE = "67108864"
 RELAY_MAX_LIFETIME_MS = "0"
